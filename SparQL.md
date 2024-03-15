@@ -1,4 +1,4 @@
-## Import OWL
+## Introdution to using SparQL
 
 Open Interactive SQL (iSQL)[http://localhost:8890/sparql] to access the Query editor 
 
